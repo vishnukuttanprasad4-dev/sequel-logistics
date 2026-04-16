@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6f9;
+}
+
+nav {
+    background: #0a1f44;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    background: #123a73;
+    color: white;
+    padding: 80px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background: #ddd;
+    border-radius: 20px;
+}
+
+.progress {
+    height: 20px;
+    width: 0%;
+    background: green;
+}
+
+input, button {
+    margin-top: 10px;
+    padding: 8px;
+}

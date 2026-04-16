@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ahmedabad AMD8 Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="projects.html">← Back</a>
+</nav>
+
+<h2 style="padding:20px;">Mumbai - BOM2</h2>
+
+<div class="card">
+    <h3 contenteditable="true">Project</h3>
+
+    <div class="progress-bar">
+        <div class="progress" id="progressBar"></div>
+    </div>
+    <p id="progressText">0%</p>
+
+    <input type="text" id="taskInput" placeholder="Add task">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
